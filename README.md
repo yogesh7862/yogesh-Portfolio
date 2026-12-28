@@ -1,26 +1,34 @@
-# Yogesh Prajapati — Developer Portfolio
+# Yogesh Prajapati | Developer Portfolio
 
-Welcome to my portfolio repository.
+Welcome! This repository contains my personal portfolio work and experiments as I grow in frontend and full-stack web development.
 
-I am a B.Tech Information Technology graduate building practical skills in frontend and full-stack web development, with a focus on React and the MERN stack.
+## 👨‍💻 About me
 
-## Skills I am developing
+I am a B.Tech Information Technology graduate focused on building practical web-development skills. I am currently strengthening my React fundamentals and learning how frontend applications connect to backend APIs and databases.
 
-- HTML, CSS, JavaScript
-- React
-- Node.js and Express
-- MongoDB and SQL fundamentals
-- REST API integration
-- Git and GitHub
+## 🧰 Skills I am developing
 
-## Projects
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Backend:** Node.js, Express
+- **Databases:** MongoDB and SQL fundamentals
+- **Tools:** Git, GitHub, VS Code, Postman
 
-Explore the repositories on my GitHub profile for my frontend practice and full-stack learning projects.
+## 🚀 Explore my work
 
-## Current focus
+- [E-commerce Web Application](https://github.com/yogesh7862/ecommerc)
+- [Food Ordering UI](https://github.com/yogesh7862/Food--Deeal)
+- [Shows Gallery](https://github.com/yogesh7862/showsGallery)
+- [React API Practice](https://github.com/yogesh7862/todo)
 
-I am improving my React fundamentals, understanding backend APIs, writing SQL queries, and learning how real development teams build and maintain applications.
+## 🎯 Current focus
 
-## Contact
+Improving React, API integration, SQL query writing, debugging, and understanding real-world team workflows.
 
-Feel free to connect with me through GitHub.
+## 🤝 Connect
+
+- GitHub: [@yogesh7862](https://github.com/yogesh7862)
+- Location: Ahmedabad, India
+
+---
+
+Thanks for visiting!
